@@ -1,0 +1,12 @@
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/bin/Debug/net9.0/Domain.dll
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.csproj.AssemblyReference.cache
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.dll
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/david.arsov/Downloads/ConsultationsApplication/Domain/obj/Debug/net9.0/ref/Domain.dll
